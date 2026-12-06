@@ -1,0 +1,68 @@
+{
+ "dropped_for_unresolvable_path": [
+  {
+   "name": "ياونيفي_ينتيرفاسيس_كونيكتيفيتي_كونيكتيفيتي",
+   "path": "aiounifi.interfaces.connectivity.Connectivity"
+  },
+  {
+   "name": "ياونيفي_ينتيرفاسيس_كونيكتيفيتي_كونيكتيفيتي_تشيك_ونيفي_وس",
+   "path": "aiounifi.interfaces.connectivity.Connectivity.check_unifi_os"
+  },
+  {
+   "name": "ياونيفي_ينتيرفاسيس_كونيكتيفيتي_كونيكتيفيتي_ريكويست",
+   "path": "aiounifi.interfaces.connectivity.Connectivity.request"
+  },
+  {
+   "name": "ياونيفي_ينتيرفاسيس_كونيكتيفيتي_كونيكتيفيتي_لوجين",
+   "path": "aiounifi.interfaces.connectivity.Connectivity.login"
+  },
+  {
+   "name": "ياونيفي_ينتيرفاسيس_كونيكتيفيتي_كونيكتيفيتي_ويبسوكيت",
+   "path": "aiounifi.interfaces.connectivity.Connectivity.websocket"
+  },
+  {
+   "name": "ياونيفي_ينتيرفاسيس_كونيكتيفيتي_TYPE_تشيكينج",
+   "path": "aiounifi.interfaces.connectivity.TYPE_CHECKING"
+  }
+ ],
+ "words_after": 223,
+ "funcs": 198,
+ "consts": 25,
+ "import_modules": [
+  "aiounifi",
+  "aiounifi.controller",
+  "aiounifi.errors",
+  "aiounifi.interfaces.api_handlers",
+  "aiounifi.interfaces.clients",
+  "aiounifi.interfaces.clients_all",
+  "aiounifi.interfaces.devices",
+  "aiounifi.interfaces.dpi_restriction_apps",
+  "aiounifi.interfaces.dpi_restriction_groups",
+  "aiounifi.interfaces.events",
+  "aiounifi.interfaces.messages",
+  "aiounifi.interfaces.outlets",
+  "aiounifi.interfaces.port_forwarding",
+  "aiounifi.interfaces.ports",
+  "aiounifi.interfaces.sites",
+  "aiounifi.interfaces.system_information",
+  "aiounifi.interfaces.traffic_routes",
+  "aiounifi.interfaces.traffic_rules",
+  "aiounifi.interfaces.wlans",
+  "aiounifi.models.api",
+  "aiounifi.models.client",
+  "aiounifi.models.configuration",
+  "aiounifi.models.device",
+  "aiounifi.models.dpi_restriction_app",
+  "aiounifi.models.dpi_restriction_group",
+  "aiounifi.models.event",
+  "aiounifi.models.message",
+  "aiounifi.models.outlet",
+  "aiounifi.models.port",
+  "aiounifi.models.port_forward",
+  "aiounifi.models.site",
+  "aiounifi.models.system_information",
+  "aiounifi.models.traffic_route",
+  "aiounifi.models.traffic_rule",
+  "aiounifi.models.wlan"
+ ]
+}
