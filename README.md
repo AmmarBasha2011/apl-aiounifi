@@ -24,7 +24,7 @@ pip install aiounifi
 
 ## الكلمات اللي بتضيفها
 
-**229 عنصراً عربياً** (الدوال: 203، الثوابت: 26).
+**223 عنصراً عربياً** (الدوال: 198، الثوابت: 25).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -215,11 +215,6 @@ pip install aiounifi
 | `ياونيفي_ينتيرفاسيس_كلينتس_كلينتس_بلوك` | `aiounifi.interfaces.clients.Clients.block` | دالة |
 | `ياونيفي_ينتيرفاسيس_كلينتس_كلينتس_ريكونيكت` | `aiounifi.interfaces.clients.Clients.reconnect` | دالة |
 | `ياونيفي_ينتيرفاسيس_كلينتس_كلينتس_ونبلوك` | `aiounifi.interfaces.clients.Clients.unblock` | دالة |
-| `ياونيفي_ينتيرفاسيس_كونيكتيفيتي_كونيكتيفيتي` | `aiounifi.interfaces.connectivity.Connectivity` | دالة |
-| `ياونيفي_ينتيرفاسيس_كونيكتيفيتي_كونيكتيفيتي_تشيك_ونيفي_وس` | `aiounifi.interfaces.connectivity.Connectivity.check_unifi_os` | دالة |
-| `ياونيفي_ينتيرفاسيس_كونيكتيفيتي_كونيكتيفيتي_ريكويست` | `aiounifi.interfaces.connectivity.Connectivity.request` | دالة |
-| `ياونيفي_ينتيرفاسيس_كونيكتيفيتي_كونيكتيفيتي_لوجين` | `aiounifi.interfaces.connectivity.Connectivity.login` | دالة |
-| `ياونيفي_ينتيرفاسيس_كونيكتيفيتي_كونيكتيفيتي_ويبسوكيت` | `aiounifi.interfaces.connectivity.Connectivity.websocket` | دالة |
 | `ياونيفي_ينتيرفاسيس_ميساجيس_ميساج_هاندلير` | `aiounifi.interfaces.messages.MessageHandler` | دالة |
 | `ياونيفي_ينتيرفاسيس_ميساجيس_ميساج_هاندلير_جديد_بيانات` | `aiounifi.interfaces.messages.MessageHandler.new_data` | دالة |
 | `ياونيفي_ينتيرفاسيس_ميساجيس_ميساج_هاندلير_سوبسكريب` | `aiounifi.interfaces.messages.MessageHandler.subscribe` | دالة |
@@ -254,6 +249,5 @@ pip install aiounifi
 | `ياونيفي_ينتيرفاسيس_ابي_هاندليرس_TYPE_تشيكينج` | `aiounifi.interfaces.api_handlers.TYPE_CHECKING` | ثابت |
 | `ياونيفي_ينتيرفاسيس_اوتليتس_TYPE_تشيكينج` | `aiounifi.interfaces.outlets.TYPE_CHECKING` | ثابت |
 | `ياونيفي_ينتيرفاسيس_بورتس_TYPE_تشيكينج` | `aiounifi.interfaces.ports.TYPE_CHECKING` | ثابت |
-| `ياونيفي_ينتيرفاسيس_كونيكتيفيتي_TYPE_تشيكينج` | `aiounifi.interfaces.connectivity.TYPE_CHECKING` | ثابت |
 | `ياونيفي_ينتيرفاسيس_ميساجيس_TYPE_تشيكينج` | `aiounifi.interfaces.messages.TYPE_CHECKING` | ثابت |
 | `ياونيفي_ينتيرفاسيس_يفينتس_TYPE_تشيكينج` | `aiounifi.interfaces.events.TYPE_CHECKING` | ثابت |
