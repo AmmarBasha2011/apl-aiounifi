@@ -196,11 +196,6 @@ AIOUNIFI_FUNCS = {
     "ياونيفي_ينتيرفاسيس_كلينتس_كلينتس_بلوك": "aiounifi.interfaces.clients.Clients.block",
     "ياونيفي_ينتيرفاسيس_كلينتس_كلينتس_ريكونيكت": "aiounifi.interfaces.clients.Clients.reconnect",
     "ياونيفي_ينتيرفاسيس_كلينتس_كلينتس_ونبلوك": "aiounifi.interfaces.clients.Clients.unblock",
-    "ياونيفي_ينتيرفاسيس_كونيكتيفيتي_كونيكتيفيتي": "aiounifi.interfaces.connectivity.Connectivity",
-    "ياونيفي_ينتيرفاسيس_كونيكتيفيتي_كونيكتيفيتي_تشيك_ونيفي_وس": "aiounifi.interfaces.connectivity.Connectivity.check_unifi_os",
-    "ياونيفي_ينتيرفاسيس_كونيكتيفيتي_كونيكتيفيتي_ريكويست": "aiounifi.interfaces.connectivity.Connectivity.request",
-    "ياونيفي_ينتيرفاسيس_كونيكتيفيتي_كونيكتيفيتي_لوجين": "aiounifi.interfaces.connectivity.Connectivity.login",
-    "ياونيفي_ينتيرفاسيس_كونيكتيفيتي_كونيكتيفيتي_ويبسوكيت": "aiounifi.interfaces.connectivity.Connectivity.websocket",
     "ياونيفي_ينتيرفاسيس_ميساجيس_ميساج_هاندلير": "aiounifi.interfaces.messages.MessageHandler",
     "ياونيفي_ينتيرفاسيس_ميساجيس_ميساج_هاندلير_جديد_بيانات": "aiounifi.interfaces.messages.MessageHandler.new_data",
     "ياونيفي_ينتيرفاسيس_ميساجيس_ميساج_هاندلير_سوبسكريب": "aiounifi.interfaces.messages.MessageHandler.subscribe",
@@ -238,12 +233,11 @@ AIOUNIFI_CONSTS = {
     "ياونيفي_ينتيرفاسيس_ابي_هاندليرس_TYPE_تشيكينج": "aiounifi.interfaces.api_handlers.TYPE_CHECKING",
     "ياونيفي_ينتيرفاسيس_اوتليتس_TYPE_تشيكينج": "aiounifi.interfaces.outlets.TYPE_CHECKING",
     "ياونيفي_ينتيرفاسيس_بورتس_TYPE_تشيكينج": "aiounifi.interfaces.ports.TYPE_CHECKING",
-    "ياونيفي_ينتيرفاسيس_كونيكتيفيتي_TYPE_تشيكينج": "aiounifi.interfaces.connectivity.TYPE_CHECKING",
     "ياونيفي_ينتيرفاسيس_ميساجيس_TYPE_تشيكينج": "aiounifi.interfaces.messages.TYPE_CHECKING",
     "ياونيفي_ينتيرفاسيس_يفينتس_TYPE_تشيكينج": "aiounifi.interfaces.events.TYPE_CHECKING",
 }
 
-IMPORT_MODULES = ['aiounifi', 'aiounifi.controller', 'aiounifi.errors', 'aiounifi.interfaces.api_handlers', 'aiounifi.interfaces.clients', 'aiounifi.interfaces.clients_all', 'aiounifi.interfaces.connectivity', 'aiounifi.interfaces.devices', 'aiounifi.interfaces.dpi_restriction_apps', 'aiounifi.interfaces.dpi_restriction_groups', 'aiounifi.interfaces.events', 'aiounifi.interfaces.messages', 'aiounifi.interfaces.outlets', 'aiounifi.interfaces.port_forwarding', 'aiounifi.interfaces.ports', 'aiounifi.interfaces.sites', 'aiounifi.interfaces.system_information', 'aiounifi.interfaces.traffic_routes', 'aiounifi.interfaces.traffic_rules', 'aiounifi.interfaces.wlans', 'aiounifi.models.api', 'aiounifi.models.client', 'aiounifi.models.configuration', 'aiounifi.models.device', 'aiounifi.models.dpi_restriction_app', 'aiounifi.models.dpi_restriction_group', 'aiounifi.models.event', 'aiounifi.models.message', 'aiounifi.models.outlet', 'aiounifi.models.port', 'aiounifi.models.port_forward', 'aiounifi.models.site', 'aiounifi.models.system_information', 'aiounifi.models.traffic_route', 'aiounifi.models.traffic_rule', 'aiounifi.models.wlan']
+IMPORT_MODULES = ["aiounifi", "aiounifi.controller", "aiounifi.errors", "aiounifi.interfaces.api_handlers", "aiounifi.interfaces.clients", "aiounifi.interfaces.clients_all", "aiounifi.interfaces.devices", "aiounifi.interfaces.dpi_restriction_apps", "aiounifi.interfaces.dpi_restriction_groups", "aiounifi.interfaces.events", "aiounifi.interfaces.messages", "aiounifi.interfaces.outlets", "aiounifi.interfaces.port_forwarding", "aiounifi.interfaces.ports", "aiounifi.interfaces.sites", "aiounifi.interfaces.system_information", "aiounifi.interfaces.traffic_routes", "aiounifi.interfaces.traffic_rules", "aiounifi.interfaces.wlans", "aiounifi.models.api", "aiounifi.models.client", "aiounifi.models.configuration", "aiounifi.models.device", "aiounifi.models.dpi_restriction_app", "aiounifi.models.dpi_restriction_group", "aiounifi.models.event", "aiounifi.models.message", "aiounifi.models.outlet", "aiounifi.models.port", "aiounifi.models.port_forward", "aiounifi.models.site", "aiounifi.models.system_information", "aiounifi.models.traffic_route", "aiounifi.models.traffic_rule", "aiounifi.models.wlan"]
 IMPORT_CHECK = r"(?<![\w.])(?:aiounifi)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
