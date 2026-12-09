@@ -1,20 +1,20 @@
 {
-  "name": "aiounifi",
-  "package": "aiounifi",
-  "version": "1.0.0",
-  "title": "مكتبة aiounifi — مكتبة aiounifi للغة APL للغة APL",
-  "description": "مكتبة aiounifi للغة APL. كلمات عربية للغة APL تلف حزمة aiounifi.",
-  "entry": "aiounifi_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aiounifi"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aiounifi"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aiounifi"
+ "name": "aiounifi",
+ "package": "aiounifi",
+ "version": "1.0.0",
+ "title": "مكتبة aiounifi للغة APL",
+ "description": "مكتبة aiounifi للغة APL. كلمات عربية للغة APL تلف حزمة aiounifi.",
+ "entry": "aiounifi_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aiounifi"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aiounifi"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aiounifi"
 }
